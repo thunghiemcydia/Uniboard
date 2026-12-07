@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Uniboard- Bàn phím gõ tiếng Việt</string>
+    <string name="home_title" translatable="false">Uniboard</string>
+    <string name="ime_brand" translatable="false">Tiếng Việt / English</string>
+    <string name="home_subtitle">Bàn phím gõ tiếng Việt cho Android</string>
+    <string name="setup_heading">BẮT ĐẦU</string>
+    <string name="enable_uniboard">1. Bật Uniboard</string>
+    <string name="select_uniboard">2. Chọn Uniboard</string>
+    <string name="features_heading">Có sẵn trong bàn phím</string>
+    <string name="features_list">• Gõ tiếng Việt bằng Telex hoặc VNI\n• Chuyển nhanh Việt / English\n• Hàng số 0–9 luôn hiển thị\n• Tương thích ứng dụng Android và Samsung S25\n• Phím rộng, dễ chạm; hỗ trợ giao diện sáng/tối</string>
+    <string name="typing_guide">Cách gõ: aa → â · aw → ă · dd → đ · s/f/r/x/j → dấu thanh</string>
+    <string name="overlay_touch_blocked">Đã chặn chạm vì có lớp phủ trên bàn phím</string>
+</resources>
